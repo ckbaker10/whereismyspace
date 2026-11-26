@@ -61,6 +61,9 @@ use elevated permissions only when you need to inspect protected directories.
 ## Build from source
 
 Requires Go **1.26 or newer** and, for the Make targets, GNU Make.
+The module selects Go **1.27.4** as its build toolchain. With Go's default
+automatic toolchain selection, Go downloads that compiler when needed; CI
+reads the same version from `go.mod`.
 
 ```sh
 make build            # builds ./whereismyspace (or: go build -o whereismyspace .)
